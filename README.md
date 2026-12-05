@@ -1,4 +1,4 @@
-# What Are We Looking For? Ontological Commitments Underlying the Search for Life
+# What Are We Looking For? Ontological Assumptions Underlying the Search for Life
 
 Companion handout for the research poster by Corey J. Knox, Arizona Astrobiology Center, University of Arizona.
 
